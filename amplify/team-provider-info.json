@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-portalstichh-dev-0960f-authRole",
+      "UnauthRoleArn": "arn:aws:iam::962564419199:role/amplify-portalstichh-dev-0960f-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::962564419199:role/amplify-portalstichh-dev-0960f-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-portalstichh-dev-0960f-deployment",
+      "UnauthRoleName": "amplify-portalstichh-dev-0960f-unauthRole",
+      "StackName": "amplify-portalstichh-dev-0960f",
+      "StackId": "arn:aws:cloudformation:us-east-1:962564419199:stack/amplify-portalstichh-dev-0960f/ce8318c0-ea1b-11f0-b0d5-12be13c3242b",
+      "AmplifyAppId": "d2opbrzt12xcb0"
+    }
+  }
+}
